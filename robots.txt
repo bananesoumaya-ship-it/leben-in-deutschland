@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bananesoumaya-ship-it.github.io/leben-in-deutschland/sitemap.xml
